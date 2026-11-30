@@ -1,0 +1,23 @@
+{
+  "name": "catalogo_de_filmes",
+  "version": "1.0.0",
+  "description": "Catalogo de filmes em forma de tabela",
+  "keywords": [
+    "catalogo"
+  ],
+  "homepage": "https://github.com/nicollyl-glitch/catalogo_de_filmes#readme",
+  "bugs": {
+    "url": "https://github.com/nicollyl-glitch/catalogo_de_filmes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nicollyl-glitch/catalogo_de_filmes.git"
+  },
+  "license": "ISC",
+  "author": "Nicolly",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
