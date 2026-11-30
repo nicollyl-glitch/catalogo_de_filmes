@@ -8,7 +8,68 @@
     font-size: 1.5rem;
     border-radius: 0 0 20px 20px;
     height: 10vh;
+    
+
 }
+
+.h3{
+    text-align: center;
+    background-color: var(--color-h3);
+    color: var(--color-leter);
+    font: 1rem;
+    height: 3vh;
+
+
+
+}
+
+.main_content{
+    display: grid;
+    border-color: var(--color-main);
+    border: 2px solid ;
+    padding: 30px;
+    margin: 30px;
+}
+
+
+.table_filmes{
+    text-align: center;
+    justify-content: center;
+
+}
+
+
+
+
+
+
+.table_filmes__title{
+    background-color: var(--color-title);
+    color: var(--color-leter);
+    font-size: 35px;
+  
+
+
+}
+
+
+.table_filmes__cabecalho{
+    border: 1px solid rgb(131, 20, 20);
+    background-color: var(--color-title);
+    color: var(--color-leter);
+    text-align: center;
+
+}
+
+
+.table_filmes tr td{
+    border: 1px solid rgb(131, 20, 20);
+    font-size: 20px;
+
+}
+
+
+
 
 
 
