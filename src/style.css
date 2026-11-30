@@ -1,5 +1,18 @@
 @import url(./reset.css);
-@import url(./components/table-alunos.css);
+@import url(./desing_system.css);
+
+.header{
+    text-align: center;
+    background-color:  var(--cor-header);
+    color: var(--color-leter);
+    font-size: 1.5rem;
+    border-radius: 0 0 20px 20px;
+    height: 10vh;
+}
+
+
+
+   
 
 
 
