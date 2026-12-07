@@ -24,12 +24,19 @@
 }
 
 .main_content{
+    
     display: grid;
     border-color: var(--color-main);
     border: 2px solid ;
     padding: 30px;
     margin: 30px;
+    border-radius:  20px;
 }
+
+
+ .main_content:hover {
+    box-shadow: 0 8px 24px var(--color-main);
+    transform: scale(0.97);}
 
 
 .table_filmes{
@@ -65,8 +72,38 @@
 .table_filmes tr td{
     border: 1px solid rgb(131, 20, 20);
     font-size: 20px;
+    border-radius: 10px;
+   
 
 }
+
+
+.container {
+    display: grid;
+    border-color: var(--color-main);
+    border: 2px solid ;
+    padding: 30px;
+    margin: 30px;
+    border-radius: 20px;
+}
+
+
+.container:hover{
+    box-shadow: 0 8px 24px var(--color-main);
+    transform: scale(0.97);}
+
+
+
+.container tr td{
+    border: 1px solid rgb(131, 20, 20);
+    font-size: 20px;
+
+}
+
+
+
+
+
 
 
 
